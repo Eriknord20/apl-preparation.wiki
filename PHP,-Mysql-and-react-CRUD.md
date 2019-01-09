@@ -8,3 +8,7 @@ php, mysql, react, phpstorm.
 Försöker koppla ihop mysql databasen med php
 * 18/12
 Fortsatte med samma ska som igår
+* 8/1
+Bytte från xampp till mamp. Håller på att koppla ihop mysql databasen till med php.
+* 9/1
+Fortsatte med samma sak som dagen innan.
