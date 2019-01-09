@@ -2,7 +2,7 @@
 ## Beskrivning
 CRUD med php, mysql och react.
 ## Språk, ramverk och program
-php, mysql, react, phpstorm.
+php, mysql, react, phpstorm, mamp.
 ## Utvecklingsdagbok
 * 17/12
 Försöker koppla ihop mysql databasen med php
