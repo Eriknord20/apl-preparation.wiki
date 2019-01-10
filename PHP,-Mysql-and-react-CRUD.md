@@ -12,3 +12,5 @@ Fortsatte med samma ska som igår
 Bytte från xampp till mamp. Håller på att koppla ihop mysql databasen till med php.
 * 9/1
 Fortsatte med samma sak som dagen innan.
+* 10/1
+Har fått databasen och php att prata med varandra. Har även nu börjat lära mig lite react. 
